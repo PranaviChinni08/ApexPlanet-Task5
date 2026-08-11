@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Order Successful | Shopora</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Shopora
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="orders.html">
+                Orders
+            </a>
+
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <a
+                href="cart.html"
+                class="cart-link"
+                aria-label="Shopping Cart"
+            >
+                🛒
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         SUCCESS MESSAGE
+    ========================================== -->
+
+    <main class="order-success-page">
+
+        <section class="order-success-card">
+
+
+            <!-- SUCCESS ICON -->
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+
+            <!-- SHOPORA LABEL -->
+
+            <p class="section-label">
+                SHOPORA
+            </p>
+
+
+            <!-- TITLE -->
+
+            <h1>
+                Order Placed Successfully!
+            </h1>
+
+
+            <!-- CUSTOMER MESSAGE -->
+
+            <p class="success-message">
+
+                Thank you,
+
+                <strong id="customer-name">
+                    Customer
+                </strong>!
+
+                Your order has been received successfully.
+
+            </p>
+
+
+            <!-- ORDER INFORMATION -->
+
+            <div class="order-success-info">
+
+                <p>
+                    Your order is being prepared.
+                </p>
+
+                <p>
+                    You will receive your order soon.
+                </p>
+
+            </div>
+
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="success-actions">
+
+
+                <a
+                    href="products.html"
+                    class="checkout-place-button"
+                >
+                    Continue Shopping
+                </a>
+
+
+                <a
+                    href="orders.html"
+                    class="checkout-place-button"
+                >
+                    View My Orders
+                </a>
+
+
+                <a
+                    href="index.html"
+                    class="continue-shopping"
+                >
+                    Back to Home
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+
+        <div class="footer-column">
+
+            <h2>
+                Shopora
+            </h2>
+
+            <p>
+                A modern shopping experience built
+                for everyone.
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="orders.html">
+                My Orders
+            </a>
+
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>
+                Contact
+            </h3>
+
+
+            <p>
+                Email: support@shopora.com
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- =========================================
+         CUSTOMER NAME
+    ========================================== -->
+
+    <script>
+
+        const customerName =
+            localStorage.getItem("customerName") ||
+            "Customer";
+
+
+        const customerNameElement =
+            document.getElementById(
+                "customer-name"
+            );
+
+
+        if (customerNameElement) {
+
+            customerNameElement.textContent =
+                customerName;
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

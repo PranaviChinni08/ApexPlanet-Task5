@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Shopora - A modern and responsive e-commerce website."
+    >
+
+    <title>Shopora | Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Shopora
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html" class="active">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="#">
+                About
+            </a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="search-btn" aria-label="Search">
+                🔍
+            </button>
+
+            <a href="cart.html" class="cart-btn">
+                🛒
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-small-text">
+                    WELCOME TO SHOPORA
+                </p>
+
+                <h1>
+                    Discover Products
+                    <br>
+                    You'll Love
+                </h1>
+
+                <p class="hero-description">
+                    Shop smarter with quality products,
+                    great prices, and a simple shopping experience.
+                </p>
+
+                <a href="products.html" class="primary-btn">
+                    Explore Products
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="hero-placeholder">
+                    🛍️
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CATEGORIES
+        ========================== -->
+
+        <section class="categories-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    SHOP BY CATEGORY
+                </p>
+
+                <h2>
+                    Explore Categories
+                </h2>
+
+            </div>
+
+            <div class="category-grid">
+
+                <a href="products.html" class="category-card">
+                    <div class="category-icon">
+                        💻
+                    </div>
+
+                    <h3>
+                        Electronics
+                    </h3>
+
+                    <p>
+                        Laptops, gadgets and more
+                    </p>
+                </a>
+
+
+                <a href="products.html" class="category-card">
+                    <div class="category-icon">
+                        👕
+                    </div>
+
+                    <h3>
+                        Fashion
+                    </h3>
+
+                    <p>
+                        Clothes and accessories
+                    </p>
+                </a>
+
+
+                <a href="products.html" class="category-card">
+                    <div class="category-icon">
+                        🏠
+                    </div>
+
+                    <h3>
+                        Home
+                    </h3>
+
+                    <p>
+                        Products for your home
+                    </p>
+                </a>
+
+
+                <a href="products.html" class="category-card">
+                    <div class="category-icon">
+                        🎒
+                    </div>
+
+                    <h3>
+                        Accessories
+                    </h3>
+
+                    <p>
+                        Useful everyday products
+                    </p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURED PRODUCTS
+        ========================== -->
+
+        <section class="featured-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    OUR PRODUCTS
+                </p>
+
+                <h2>
+                    Featured Products
+                </h2>
+
+                <p>
+                    Check out some of our popular products.
+                </p>
+
+            </div>
+
+
+            <div class="product-grid" id="featured-products">
+
+                <!-- Products will be inserted using JavaScript -->
+
+            </div>
+
+
+            <div class="view-products">
+
+                <a href="products.html" class="secondary-btn">
+                    View All Products
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WHY CHOOSE US
+        ========================== -->
+
+        <section class="features-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    WHY SHOP WITH US
+                </p>
+
+                <h2>
+                    Shopping Made Simple
+                </h2>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        🚚
+                    </div>
+
+                    <h3>
+                        Fast Delivery
+                    </h3>
+
+                    <p>
+                        Get your orders delivered quickly
+                        and safely.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        🔒
+                    </div>
+
+                    <h3>
+                        Secure Shopping
+                    </h3>
+
+                    <p>
+                        Your information is handled
+                        with security in mind.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        ⭐
+                    </div>
+
+                    <h3>
+                        Quality Products
+                    </h3>
+
+                    <p>
+                        Discover products selected
+                        for quality and value.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        💬
+                    </div>
+
+                    <h3>
+                        Customer Support
+                    </h3>
+
+                    <p>
+                        We're here to help whenever
+                        you need us.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>
+                    Shopora
+                </h2>
+
+                <p>
+                    A modern shopping experience
+                    built for everyone.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    Email: support@shopora.com
+                </p>
+
+                <p>
+                    Phone: +91 98765 43210
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Shopora. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/products.js"></script>
+
+    <script src="js/cart.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

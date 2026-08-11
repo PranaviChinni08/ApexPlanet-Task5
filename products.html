@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Browse all products available at Shopora."
+    >
+
+    <title>Products | Shopora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Shopora
+        </div>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a
+                href="products.html"
+                class="active"
+            >
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="#">
+                About
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button
+                class="search-btn"
+                aria-label="Search"
+            >
+                🔍
+            </button>
+
+
+            <a
+                href="cart.html"
+                class="cart-btn"
+            >
+                🛒
+
+                <span id="cart-count">
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         PRODUCTS PAGE
+    ========================== -->
+
+    <main class="products-page">
+
+
+        <!-- PAGE HEADER -->
+
+        <section class="products-header">
+
+            <p class="section-label">
+                SHOPORA STORE
+            </p>
+
+            <h1>
+                Explore Our Products
+            </h1>
+
+            <p>
+                Find products you'll love at great prices.
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             SEARCH & FILTER
+        ========================== -->
+
+        <section class="product-controls">
+
+            <div class="search-container">
+
+                <label
+                    for="product-search"
+                    class="sr-only"
+                >
+                    Search products
+                </label>
+
+                <input
+                    type="search"
+                    id="product-search"
+                    placeholder="Search products..."
+                >
+
+            </div>
+
+
+            <div class="filter-container">
+
+                <label
+                    for="category-filter"
+                    class="sr-only"
+                >
+                    Filter by category
+                </label>
+
+                <select id="category-filter">
+
+                    <option value="all">
+                        All Categories
+                    </option>
+
+                    <option value="Electronics">
+                        Electronics
+                    </option>
+
+                    <option value="Fashion">
+                        Fashion
+                    </option>
+
+                    <option value="Home">
+                        Home
+                    </option>
+
+                    <option value="Accessories">
+                        Accessories
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="sort-container">
+
+                <label
+                    for="sort-products"
+                    class="sr-only"
+                >
+                    Sort products
+                </label>
+
+                <select id="sort-products">
+
+                    <option value="default">
+                        Sort By
+                    </option>
+
+                    <option value="low-high">
+                        Price: Low to High
+                    </option>
+
+                    <option value="high-low">
+                        Price: High to Low
+                    </option>
+
+                    <option value="name">
+                        Name: A-Z
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             PRODUCT COUNT
+        ========================== -->
+
+        <div class="product-result-info">
+
+            <p id="product-result-count">
+                Showing products
+            </p>
+
+        </div>
+
+
+
+        <!-- =========================
+             PRODUCTS
+        ========================== -->
+
+        <section
+            class="product-grid all-products-grid"
+            id="all-products"
+        >
+
+            <!-- Products will be created with JavaScript -->
+
+        </section>
+
+
+
+        <!-- =========================
+             NO PRODUCTS MESSAGE
+        ========================== -->
+
+        <div
+            id="no-products"
+            class="no-products"
+            hidden
+        >
+
+            <div class="no-products-icon">
+                🔍
+            </div>
+
+            <h2>
+                No Products Found
+            </h2>
+
+            <p>
+                Try another search or category.
+            </p>
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h2>
+                    Shopora
+                </h2>
+
+                <p>
+                    A modern shopping experience
+                    built for everyone.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    Email: support@shopora.com
+                </p>
+
+                <p>
+                    Phone: +91 98765 43210
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Shopora. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+
+
+</body>
+</html>

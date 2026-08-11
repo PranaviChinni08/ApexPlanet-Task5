@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Shopping Cart | Shopora</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Shopora
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="#">
+                About
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button
+                type="button"
+                aria-label="Search"
+            >
+                🔍
+            </button>
+
+
+            <a
+                href="cart.html"
+                class="cart-link"
+            >
+                🛒
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         CART PAGE
+    ========================================== -->
+
+    <main class="cart-page">
+
+        <div class="cart-header">
+
+            <p class="section-label">
+                SHOPORA STORE
+            </p>
+
+            <h1>
+                Your Shopping Cart
+            </h1>
+
+            <p>
+                Review your products before checkout.
+            </p>
+
+        </div>
+
+
+        <div class="cart-container">
+
+
+            <!-- CART ITEMS -->
+
+            <section
+                id="cart-items"
+                class="cart-items"
+            >
+            </section>
+
+
+            <!-- CART SUMMARY -->
+
+            <aside class="cart-summary">
+
+                <h2>
+                    Order Summary
+                </h2>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Items
+                    </span>
+
+                    <span id="cart-item-count">
+                        0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <span id="cart-subtotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Delivery
+                    </span>
+
+                    <span>
+                        Free
+                    </span>
+
+                </div>
+
+
+                <hr>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <span id="cart-total">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <button
+                    id="checkout-button"
+                    class="checkout-button"
+                    type="button"
+                >
+                    Proceed to Checkout
+                </button>
+
+
+                <a
+                    href="products.html"
+                    class="continue-shopping"
+                >
+                    ← Continue Shopping
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-column">
+
+            <h2>
+                Shopora
+            </h2>
+
+            <p>
+                A modern shopping experience built
+                for everyone.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                Email: support@shopora.com
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="js/products.js"></script>
+
+    <script src="js/cart.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+
+    <title>Checkout | Shopora</title>
+
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+
+        <div class="logo">
+            Shopora
+        </div>
+
+
+        <nav>
+
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+
+            <a
+                href="checkout.html"
+                class="active"
+            >
+                Checkout
+            </a>
+
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+
+            <a
+                href="cart.html"
+                class="cart-link"
+                aria-label="Shopping Cart"
+            >
+                🛒
+            </a>
+
+
+        </div>
+
+
+    </header>
+
+
+
+    <!-- =========================================
+         CHECKOUT
+    ========================================== -->
+
+    <main class="checkout-page">
+
+
+        <div class="checkout-header">
+
+
+            <p class="section-label">
+                SHOPORA
+            </p>
+
+
+            <h1>
+                Checkout
+            </h1>
+
+
+            <p>
+                Complete your details to place your order.
+            </p>
+
+
+        </div>
+
+
+
+        <div class="checkout-container">
+
+
+            <!-- =====================================
+                 CUSTOMER INFORMATION
+            ====================================== -->
+
+            <section class="checkout-form">
+
+
+                <h2>
+                    Customer Information
+                </h2>
+
+
+                <form
+                    id="checkout-form"
+                    novalidate
+                >
+
+
+                    <!-- FULL NAME -->
+
+                    <div class="form-group">
+
+
+                        <label for="full-name">
+                            Full Name
+                        </label>
+
+
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+
+                    </div>
+
+
+
+                    <!-- PHONE -->
+
+                    <div class="form-group">
+
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                            required
+                        >
+
+
+                    </div>
+
+
+
+                    <!-- ADDRESS -->
+
+                    <div class="form-group">
+
+
+                        <label for="address">
+                            Address
+                        </label>
+
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            rows="4"
+                            placeholder="Enter your complete address"
+                            autocomplete="street-address"
+                            required
+                        ></textarea>
+
+
+                    </div>
+
+
+
+                    <!-- CITY + PIN -->
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+
+                            <label for="city">
+                                City
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="city"
+                                name="city"
+                                placeholder="City"
+                                autocomplete="address-level2"
+                                required
+                            >
+
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+
+                            <label for="pincode">
+                                PIN Code
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="pincode"
+                                name="pincode"
+                                placeholder="PIN Code"
+                                autocomplete="postal-code"
+                                inputmode="numeric"
+                                required
+                            >
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- PLACE ORDER -->
+
+                    <button
+                        type="submit"
+                        class="checkout-place-button"
+                    >
+                        Place Order
+                    </button>
+
+
+                </form>
+
+
+            </section>
+
+
+
+            <!-- =====================================
+                 ORDER SUMMARY
+            ====================================== -->
+
+            <aside class="checkout-summary">
+
+
+                <h2>
+                    Order Summary
+                </h2>
+
+
+
+                <!-- PRODUCTS -->
+
+                <div
+                    id="checkout-items"
+                    class="checkout-items"
+                >
+                </div>
+
+
+
+                <hr>
+
+
+
+                <!-- SUBTOTAL -->
+
+                <div class="checkout-summary-row">
+
+
+                    <span>
+                        Subtotal
+                    </span>
+
+
+                    <span id="checkout-subtotal">
+                        ₹0
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- DELIVERY -->
+
+                <div class="checkout-summary-row">
+
+
+                    <span>
+                        Delivery
+                    </span>
+
+
+                    <span>
+                        Free
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- TOTAL -->
+
+                <div class="checkout-total">
+
+
+                    <span>
+                        Total
+                    </span>
+
+
+                    <span id="checkout-total">
+                        ₹0
+                    </span>
+
+
+                </div>
+
+
+            </aside>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+
+        <div class="footer-column">
+
+
+            <h2>
+                Shopora
+            </h2>
+
+
+            <p>
+                A modern shopping experience built
+                for everyone.
+            </p>
+
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+
+            <h3>
+                Quick Links
+            </h3>
+
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+
+            <h3>
+                Contact
+            </h3>
+
+
+            <p>
+                Email: support@shopora.com
+            </p>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+
+    <!-- Product data and formatPrice() -->
+
+    <script src="js/products.js"></script>
+
+
+    <!-- Cart functions -->
+
+    <script src="js/cart.js"></script>
+
+
+    <!-- Checkout functionality -->
+
+    <script src="js/checkout.js"></script>
+
+
+</body>
+
+
+</html>
